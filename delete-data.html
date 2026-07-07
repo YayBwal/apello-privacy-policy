@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apello - Data Deletion Request</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #0a0a0b;
+            color: #e4e4e7;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 720px; margin: 0 auto; padding: 60px 24px 80px; }
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .header h1 { font-size: 32px; font-weight: 700; color: #fff; margin-bottom: 8px; letter-spacing: -0.5px; }
+        .header .subtitle { font-size: 14px; color: #71717a; }
+        h2 { font-size: 20px; font-weight: 600; color: #fff; margin-top: 40px; margin-bottom: 12px; }
+        p { color: #a1a1aa; font-size: 15px; margin-bottom: 16px; }
+        ul { list-style: none; padding-left: 0; margin-bottom: 16px; }
+        ul li { position: relative; padding-left: 20px; color: #a1a1aa; font-size: 15px; margin-bottom: 8px; }
+        ul li::before { content: "•"; position: absolute; left: 0; color: #3b82f6; font-weight: bold; }
+        a { color: #3b82f6; text-decoration: none; }
+        a:hover { color: #60a5fa; }
+        strong { color: #d4d4d8; font-weight: 600; }
+        .section { padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.04); }
+        .section:last-of-type { border-bottom: none; }
+        .step-number {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 28px; height: 28px; border-radius: 50%;
+            background: rgba(59,130,246,0.15); color: #3b82f6;
+            font-size: 14px; font-weight: 600; margin-right: 10px;
+        }
+        .step { display: flex; align-items: flex-start; margin-bottom: 16px; }
+        .step p { margin-bottom: 0; }
+        .info-box {
+            background: rgba(59,130,246,0.08);
+            border: 1px solid rgba(59,130,246,0.15);
+            border-radius: 10px; padding: 20px; margin: 24px 0;
+        }
+        .info-box p { color: #93c5fd; margin-bottom: 0; }
+        .footer {
+            text-align: center; margin-top: 48px; padding-top: 32px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            color: #52525b; font-size: 13px;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 40px 20px 60px; }
+            .header h1 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Apello</h1>
+            <p class="subtitle">Data Deletion Request</p>
+        </div>
+
+        <div class="section">
+            <h2>About Data Collection</h2>
+            <p>
+                Apello is a product catalog application. <strong>Regular users do not need to create an account</strong> to use the app. The app may collect the following data during normal usage:
+            </p>
+            <ul>
+                <li><strong>Search queries</strong> — used to improve product search and analytics</li>
+                <li><strong>Device identifiers</strong> — push notification tokens (Firebase Cloud Messaging)</li>
+            </ul>
+            <p>
+                No personal information such as name, phone number, or payment details is collected from regular users.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>How to Request Data Deletion</h2>
+            <p>If you would like your data to be deleted, please follow these steps:</p>
+
+            <div class="step">
+                <span class="step-number">1</span>
+                <p>Send an email to <a href="mailto:lightempireog@gmail.com">lightempireog@gmail.com</a></p>
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                <p>Use the subject line: <strong>"Apello Data Deletion Request"</strong></p>
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                <p>In the email body, include a description of the data you would like deleted (e.g., search history, push notification data) and any identifying details such as device model or approximate usage dates.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>What Data Will Be Deleted</h2>
+            <p>Upon receiving a valid deletion request, the following data will be permanently removed:</p>
+            <ul>
+                <li><strong>Search history</strong> — all recorded search queries associated with your usage</li>
+                <li><strong>Device tokens</strong> — push notification identifiers linked to your device</li>
+                <li><strong>Usage analytics</strong> — any interaction data collected during app usage</li>
+            </ul>
+
+            <h2>What Data May Be Retained</h2>
+            <p>The following data may be retained for legitimate business or legal purposes:</p>
+            <ul>
+                <li><strong>Aggregated, anonymized analytics</strong> — data that cannot identify individual users may be retained for product improvement</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Processing Time</h2>
+            <p>
+                We will process your deletion request within <strong>30 days</strong> of receiving it. You will receive a confirmation email once the deletion is complete.
+            </p>
+        </div>
+
+        <div class="info-box">
+            <p>📧 For any questions, contact us at <a href="mailto:lightempireog@gmail.com" style="color:#60a5fa;">lightempireog@gmail.com</a></p>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Apello. All rights reserved.</p>
+            <p style="margin-top: 8px;"><a href="index.html">Privacy Policy</a></p>
+        </div>
+    </div>
+</body>
+</html>
